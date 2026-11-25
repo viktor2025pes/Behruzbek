@@ -1,0 +1,6 @@
+{
+  "name": "Techgallery",
+  "description": "O'zbekistondagi barcha IT tadbirlari — hackathon, forum, tech week, meetup va workshoplar uchun bepul kalendar-platforma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
